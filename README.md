@@ -4,11 +4,11 @@ A comprehensive MCP (Model Context Protocol) server that automatically analyzes 
 
 ## Features
 
-- 🔍 **Repository Scanning**: Automatically discovers and analyzes Python files
-- 📝 **Documentation Generation**: Creates README, API docs, and setup guides
-- 💡 **Interactive Help**: Explains specific functions and classes
-- 📦 **Dependency Tracking**: Identifies all imports and packages
-- 🎯 **MCP Integration**: Works seamlessly with Claude Desktop
+- **Repository Scanning**: Automatically discovers and analyzes Python files
+- **Documentation Generation**: Creates README, API docs, and setup guides
+- **Interactive Help**: Explains specific functions and classes
+- **Dependency Tracking**: Identifies all imports and packages
+- **MCP Integration**: Works seamlessly with Claude Desktop
 
 ## Quick Start
 
@@ -96,7 +96,7 @@ For issues or questions, please open an issue on GitHub.
 
 ## Author
 
-Your Name - Your Email
+Lubaina - lubainahumayoun@gmail.com
 
 ## Acknowledgments
 
